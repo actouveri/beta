@@ -1,0 +1,10 @@
+{
+  "name": "Action ou Vérité",
+  "short_name": "Action Vérité",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#15112A",
+  "theme_color": "#15112A",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
